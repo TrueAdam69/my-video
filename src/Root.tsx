@@ -1,24 +1,58 @@
 import "./index.css";
+import React from "react";
 import { Composition } from "remotion";
 import { HelloWorld, myCompSchema } from "./HelloWorld";
 import { Logo, myCompSchema2 } from "./HelloWorld/Logo";
+import { LyricsVideo } from "./LyricsVideo/LyricsVideo";
+import { TortoiseHareVideo } from "./TortoiseHare/TortoiseHareVideo";
+import { MioTravelVideo } from "./MioTravel/MioTravelVideo";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* ─── MIO Travel Agency ───────────────────────────────── */}
       <Composition
-        // You can take the "id" to render a video:
-        // npx remotion render HelloWorld
+        id="MioTravel"
+        component={MioTravelVideo}
+        durationInFrames={900} // 30 seconds × 30fps
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+
+      {/* ─── Tortoise & Hare ────────────────────────────────────── */}
+      <Composition
+        id="TortoiseAndHare"
+        component={TortoiseHareVideo}
+        durationInFrames={750} // 25 seconds × 30fps
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+
+      {/* ─── Lyrics Video ─────────────────────────────────────── */}
+      <Composition
+        id="LyricsVideo"
+        component={LyricsVideo}
+        durationInFrames={300} // 10 seconds × 30fps
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+
+      {/* ─── Default HelloWorld examples ──────────────────────── */}
+      <Composition
         id="HelloWorld"
         component={HelloWorld}
         durationInFrames={150}
         fps={30}
         width={1920}
         height={1080}
-        // You can override these props for each render:
-        // https://www.remotion.dev/docs/parametrized-rendering
         schema={myCompSchema}
         defaultProps={{
           titleText: "Welcome to Remotion",
@@ -28,7 +62,6 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-      {/* Mount any React component to make it show up in the sidebar and work on it individually! */}
       <Composition
         id="OnlyLogo"
         component={Logo}

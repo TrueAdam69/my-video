@@ -1,0 +1,174 @@
+﻿Bundling 6%
+Bundling 19%
+Bundling 64%
+Bundling 70%
+Bundling 75%
+Bundling 80%
+Bundling 85%
+Bundling 91%
+Bundling 98%
+Bundling 100%
+Copying public dir 56.8 MB
+Copying public dir 90.2 MB
+Copying public dir 271 MB
+Copying public dir 295.9 MB
+Copying public dir 310.2 MB
+Getting composition
+node.exe : [40m Tab 0, node_
+modules/@remotion/google-font
+s/dist/esm/Montserrat.mjs:95 
+[49m [33mMade 45 network 
+requests to load fonts for 
+Montserrat. Consider loading 
+fewer weights and subsets by 
+passing options to 
+loadFont(). Disable this 
+warning by passing "ignoreToo
+ManyRequestsWarning: true" 
+to "options".[39m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([40m T  
+  ab 0, no..."options".[3   
+ 9m:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[40m Tab 0, node_modules/@re
+motion/google-fonts/dist/esm/
+Montserrat.mjs:95 [49m 
+[33mMade 90 network 
+requests to load fonts for 
+Montserrat. Consider loading 
+fewer weights and subsets by 
+passing options to 
+loadFont(). Disable this 
+warning by passing "ignoreToo
+ManyRequestsWarning: true" 
+to "options".[39m
+[90mComposition          MioTravel[39m
+[90mCodec                h264[39m
+[90mOutput               out/MioTravel.mp4[39m
+[90mConcurrency          1x[39m
+Rendered 0/900
+[40m Tab 0, node_modules/@re
+motion/google-fonts/dist/esm/
+Montserrat.mjs:95 [49m 
+[33mMade 45 network 
+requests to load fonts for 
+Montserrat. Consider loading 
+fewer weights and subsets by 
+passing options to 
+loadFont(). Disable this 
+warning by passing "ignoreToo
+ManyRequestsWarning: true" 
+to "options".[39m
+[40m Tab 0, node_modules/@re
+motion/google-fonts/dist/esm/
+Montserrat.mjs:95 [49m 
+[33mMade 90 network 
+requests to load fonts for 
+Montserrat. Consider loading 
+fewer weights and subsets by 
+passing options to 
+loadFont(). Disable this 
+warning by passing "ignoreToo
+ManyRequestsWarning: true" 
+to "options".[39m
+
+≡ƒÆí Get help for this issue at https://remotion.dev/docs/timeout
+
+[31mAn error occurred while rendering frame 0:[39m
+[31m[41m[37m Error 
+[39m[31m[49m[39m [31mA 
+delayRender() "Loading 
+<Html5Video> duration with sr
+c=http://localhost:3002/1bc66
+9225f71e556.mp4" was called 
+but not cleared after 
+58000ms. See https://remotion
+.dev/docs/timeout for help. 
+[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:440[24m
+[90m438[39m Γöé [90m  if (environment.isClientSideRendering) {[39m
+[90m439[39m Γöé [90m    scope.remotion_cancelledError = getErrorStackWithMessage(Error(message));[39m
+440 Γöé   } else {
+[90m441[39m Γöé [90m    cancelRenderInternal(scope, Error(message));[39m
+[90m442[39m Γöé [90m  }[39m
+[90m443[39m Γöé [90m}, timeoutToUse)[39m
+
+
+[31m≡ƒòº The delayRender() 
+call is located at:[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:421[24m
+[90m419[39m Γöé [90mconst handle = Math.random();[39m
+[90m420[39m Γöé [90mscope.remotion_delayRenderHandles.push(handle);[39m
+421 Γöé const called = Error().stack?.replace(/^Error/g, "") ?? "";
+[90m422[39m Γöé [90mif (environment.isRendering) {[39m
+[90m423[39m Γöé [90m  const timeoutToUse = (options?.timeoutInMilliseconds ?? scope.remotion_puppeteerTimeout ?? defaultTimeout) - 2000;[39m
+[90m424[39m Γöé [90m  const retriesLeft = (options?.retries ?? 0) - (scope.remotion_attempt - 1);[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:554[24m
+[90m552[39m Γöé [90m  return Math.random();[39m
+[90m553[39m Γöé [90m}[39m
+554 Γöé return delayRenderInternal({
+[90m555[39m Γöé [90m  scope,[39m
+[90m556[39m Γöé [90m  environment,[39m
+[90m557[39m Γöé [90m  label: label ?? null,[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:8470[24m
+[90m8468[39m Γöé [90m  return;[39m
+[90m8469[39m Γöé [90m}[39m
+8470 Γöé const newHandle = delayRender2("Loading <Html5Video> duration with src=" + src, {
+[90m8471[39m Γöé [90m  retries: delayRenderRetries ?? undefined,[39m
+[90m8472[39m Γöé [90m  timeoutInMilliseconds: delayRenderTimeoutInMilliseconds ?? undefined[39m
+[90m8473[39m Γöé [90m});[39m
+[90mat commitHookEffectListMount [94m(node_modules/react-dom/cjs/react-dom-client.production.js:8583)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9015)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9014)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9078)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:421[24m
+[90m419[39m Γöé [90mconst handle = Math.random();[39m
+[90m420[39m Γöé [90mscope.remotion_delayRenderHandles.push(handle);[39m
+421 Γöé const called = Error().stack?.replace(/^Error/g, "") ?? "";
+[90m422[39m Γöé [90mif (environment.isRendering) {[39m
+[90m423[39m Γöé [90m  const timeoutToUse = (options?.timeoutInMilliseconds ?? scope.remotion_puppeteerTimeout ?? defaultTimeout) - 2000;[39m
+[90m424[39m Γöé [90m  const retriesLeft = (options?.retries ?? 0) - (scope.remotion_attempt - 1);[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:554[24m
+[90m552[39m Γöé [90m  return Math.random();[39m
+[90m553[39m Γöé [90m}[39m
+554 Γöé return delayRenderInternal({
+[90m555[39m Γöé [90m  scope,[39m
+[90m556[39m Γöé [90m  environment,[39m
+[90m557[39m Γöé [90m  label: label ?? null,[39m
+
+at [4mnode_modules/remotion/dist/esm/index.mjs:8470[24m
+[90m8468[39m Γöé [90m  return;[39m
+[90m8469[39m Γöé [90m}[39m
+8470 Γöé const newHandle = delayRender2("Loading <Html5Video> duration with src=" + src, {
+[90m8471[39m Γöé [90m  retries: delayRenderRetries ?? undefined,[39m
+[90m8472[39m Γöé [90m  timeoutInMilliseconds: delayRenderTimeoutInMilliseconds ?? undefined[39m
+[90m8473[39m Γöé [90m});[39m
+[90mat commitHookEffectListMount [94m(node_modules/react-dom/cjs/react-dom-client.production.js:8583)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9015)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9014)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+[90mat commitLayoutEffectOnFiber [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9078)[39m[90m[39m
+[90mat recursivelyTraverseLayoutEffects [94m(node_modules/react-dom/cjs/react-dom-client.production.js:9904)[39m[90m[39m
+[90mat [94m(node_modules/remotion/dist/esm/index.mjs:441)[39m[90m[39m
