@@ -3,27 +3,39 @@ name: Render Remotion Video
 on:
   push:
     branches:
-      - main
+      - main  # or your default branch
 
 jobs:
   render:
     runs-on: ubuntu-latest
+
     steps:
+      # Step 1: Checkout repo
       - uses: actions/checkout@v4
 
+      # Step 2: Setup Node.js
       - uses: actions/setup-node@v4
         with:
           node-version: 20
 
+      # Step 3: Install dependencies
       - name: Install dependencies
         run: npm install
 
+      # Step 4: Install Chrome for Remotion
       - name: Install Chrome
         run: npx remotion browser ensure
 
-      - name: Render video
-        run: npx remotion render MioTravel out/MioTravel.mp4 --timeout=120000 --concurrency=4
+      # Step 5: Detect number of cores
+      - name: Get available CPU cores
+        id: cores
+        run: echo "CORES=$(nproc)" >> $GITHUB_ENV
 
+      # Step 6: Render the video using all available cores
+      - name: Render video
+        run: npx remotion render MioTravel out/MioTravel.mp4 --concurrency=$CORES --scale 0.7
+
+      # Step 7: Upload the rendered video as artifact
       - name: Upload video
         uses: actions/upload-artifact@v4
         with:
