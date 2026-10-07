@@ -1,9 +1,7 @@
 name: Render Remotion Video
 
 on:
-  push:
-    branches:
-      - main  # or your default branch
+  workflow_dispatch:  # or your default branch
 
 jobs:
   render:
